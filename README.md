@@ -1,2 +1,15 @@
-# midnight-rush
-Midnight Rush | A festive 2D Christmas game by LARPER PRODUCTION. Download the Windows playtest in Releases.
+# Midnight Rush
+
+A Christmas Eve adventure by **LARPER PRODUCTION**. Build toys, wrap gifts, train eight reindeer, pack your sleigh and deliver presents across the world.
+
+## [Download Midnight Rush for Windows x64 (48 MB)](https://github.com/Ban-exe/midnight-rush/releases/download/v0.11.0-playtest/MidnightRush-v0.11.0-Windows-x64.zip)
+
+1. Download the Windows ZIP above, not GitHub’s Code → Download ZIP.
+2. Right-click the downloaded file and choose **Extract All**.
+3. Open **MidnightRush.exe**. No Godot installation required.
+
+This is an unsigned Windows playtest, so Windows may display a security warning. The ZIP includes controls and engine license notices. Press F11 for windowed mode, P to pause and M to mute.
+
+**Playtest v0.11** • [Release notes](https://github.com/Ban-exe/midnight-rush/releases/tag/v0.11.0-playtest) • [Report a bug](https://github.com/Ban-exe/midnight-rush/issues)
+
+This repository distributes playable builds only. Made with Godot 4.8 and OpenAI assistance.
